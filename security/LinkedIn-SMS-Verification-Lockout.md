@@ -5,7 +5,7 @@
 **Status:** Resolved
 
 ## Symptom
-![LinkedIn error: maximum number of attempts reached](images/linkedin-max-attempts-error.jpeg)
+![LinkedIn error: maximum number of attempts reached](../images/linkedin-max-attempts-error.jpeg)
 I could not sign in to LinkedIn. After I entered my password and the captcha, LinkedIn asked me to verify my phone number. The SMS code never arrived. After several attempts, the page said: "You have reached the maximum number of attempts. Please try again at a later date."
 
 ## Diagnosis
@@ -19,11 +19,11 @@ I could not sign in to LinkedIn. After I entered my password and the captcha, Li
 4. Reset my password and signed back in.
 
 ## Fix
-![Two-factor authentication turned on with an authenticator app](images/linkedin-2fa-enabled.jpeg)
+![Two-factor authentication turned on with an authenticator app](../images/linkedin-2fa-enabled.jpeg)
 Enabled two-factor authentication (2FA) with Microsoft Authenticator, so I no longer depend on SMS.
 
 ## Problem during the fix
-![LinkedIn error: Please enter the correct code](images/linkedin-incorrect-code-error.jpeg)
+![LinkedIn error: Please enter the correct code](../images/linkedin-incorrect-code-error.jpeg)
 LinkedIn showed "Please enter the correct code" when I confirmed the authenticator code.
 - Checked that the code had not expired (they change every 30 seconds)
 - Synced the phone time in the app settings
