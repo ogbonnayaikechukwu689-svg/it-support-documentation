@@ -2,7 +2,7 @@
 
 ## Problem
 Laptop displayed "Boot Device Not Found" error with Hard Disk (3F0) code on startup. Windows would not load.
-![HP laptop showing Boot Device Not Found Hard Disk 3F0 error](images/hp-3f0-error-screen.jpeg)
+![HP laptop showing Boot Device Not Found Hard Disk 3F0 error](../images/hp-3f0-error-screen.jpeg)
 
 ## Device
 - Brand: HP
