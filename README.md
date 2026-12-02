@@ -26,7 +26,24 @@ A collection of real-world IT support cases, troubleshooting steps and solutions
 
 ## 👤 About
 
-Aspiring IT Support Specialist currently studying Computer Science at Federal University of Technology Owerri (FUTO). Building hands-on experience through real-world troubleshooting and self-directed learning.
+
+IT Support Specialist and Computer Science student. I troubleshoot real hardware, Windows, and account problems, and I document every fix so others can learn from it. Each case follows the same format: **Problem, Steps, Fix, Lesson.**
+
+**What I have completed:**
+- Google Technical Support Fundamentals
+- Google: The Bits and Bytes of Computer Networking
+- Cisco Introduction to Cybersecurity
+- Webdeves Academy Cyber Security Training
+- Microsoft AI Skills Fest badge
+
+**What I am working on now:**
+- Building a home lab with Windows and Ubuntu virtual machines
+- Practicing Microsoft 365 administration and networking
+- Adding new labs and case studies to this repository
+
+**Skills:** Help Desk · Networking · Windows/Linux · Troubleshooting · Documentation
+
+**Connect with me:** [LinkedIn](https://www.linkedin.com/in/ikechukwu-ogbonnaya-b7587a406)
 
 
 
