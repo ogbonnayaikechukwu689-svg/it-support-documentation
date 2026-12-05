@@ -12,6 +12,7 @@ A collection of real-world IT support cases, troubleshooting steps and solutions
 | Unwanted Apps at Startup (Notion & Edge) | Disabled unnecessary startup programs via Task Manager | [View Case](windows/Windows-Startup-Apps-Notion-Edge.md) |
 | Blue Screen Crash (IRQL_NOT_LESS_OR_EQUAL) | Diagnosed a kernel crash using Reliability Monitor and WinDbg dump analysis | [View Case](windows/Blue-Screen-IRQL-Not-Less-Or-Equal.md) |
 |LinkedIn Lockout: SMS Verification Code Not Delivered | Account access | [View Case](security/LinkedIn-SMS-Verification-Lockout.md) | Resolved |
+| No Internet Connection: Ticket Walkthrough | Step-by-step help desk process for a "my internet isn't working" ticket | [View Case](knowledge-base/No-Internet-Connection-Ticket-Walkthrough.md) |
 
 ---
 
