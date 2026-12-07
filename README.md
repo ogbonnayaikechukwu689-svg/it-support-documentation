@@ -13,6 +13,7 @@ A collection of real-world IT support cases, troubleshooting steps and solutions
 | Blue Screen Crash (IRQL_NOT_LESS_OR_EQUAL) | Diagnosed a kernel crash using Reliability Monitor and WinDbg dump analysis | [View Case](windows/Blue-Screen-IRQL-Not-Less-Or-Equal.md) |
 |LinkedIn Lockout: SMS Verification Code Not Delivered | Account access | [View Case](security/LinkedIn-SMS-Verification-Lockout.md) | Resolved |
 | No Internet Connection: Ticket Walkthrough | Step-by-step help desk process for a "my internet isn't working" ticket | [View Case](knowledge-base/No-Internet-Connection-Ticket-Walkthrough.md) |
+| Windows Activity Monitoring with Sysmon | Installed Sysmon, ran safe tests, and read process, DNS, network, and file events in Event Viewer, with a video walkthrough | [View Case](security/Sysmon-Windows-Activity-Monitoring.md) |
 
 ---
 
